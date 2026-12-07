@@ -25,7 +25,7 @@ My current research interest includes interactive videos, visual content generat
 
 # 🔥 News
 
-- *Dec. 2026*: Excited to introduce [Zoooo-WM](https://research.zoooo.ai/Zoooo-WM), a step toward **social world models** built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction.
+- *Nov. 2026*: Excited to introduce [Zoooo-WM](https://research.zoooo.ai/Zoooo-WM), a step toward **social world models** built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction.
 - *Nov. 2026*: We release [SolarWM-H3 Memory](https://solarx-team.github.io/SolarWM-H3-Memory/), improving long-term scene consistency and preserving visual details across revisits.
 - *Oct. 2026*: We release [SolarWM-H3 Realtime](https://solarx-team.github.io/SolarWM-H3-Realtime/), enabling low-latency interactive video generation from an image and a prompt, with real-time camera control.
 - *Sept. 2026*: Excited to introduce [SolarWM](https://junchao-cs.github.io/SolarWM-Web/), a **fully open** foundation for building interactive video world models **from data preparation through long-horizon inference**!
