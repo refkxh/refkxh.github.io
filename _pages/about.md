@@ -25,6 +25,7 @@ My current research interest includes interactive videos, visual content generat
 
 # 🔥 News
 
+- *Dec. 2026*: Excited to introduce [Zoooo-WM](https://research.zoooo.ai/Zoooo-WM), a step toward **social world models** built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction.
 - *Nov. 2026*: We release [SolarWM-H3 Memory](https://solarx-team.github.io/SolarWM-H3-Memory/), improving long-term scene consistency and preserving visual details across revisits.
 - *Oct. 2026*: We release [SolarWM-H3 Realtime](https://solarx-team.github.io/SolarWM-H3-Realtime/), enabling low-latency interactive video generation from an image and a prompt, with real-time camera control.
 - *Sept. 2026*: Excited to introduce [SolarWM](https://junchao-cs.github.io/SolarWM-Web/), a **fully open** foundation for building interactive video world models **from data preparation through long-horizon inference**!
@@ -34,7 +35,7 @@ My current research interest includes interactive videos, visual content generat
 - *Mar. 2026*: &nbsp;🎉🎉 [UniVidX](https://houyuanchen111.github.io/UniVidX.github.io/) is accepted by SIGGRAPH 2026 as an **ACM TOG Journal Track** paper!
 - *Feb. 2026*: &nbsp;🎉🎉 [BiCo](https://refkxh.github.io/BiCo_Webpage/) is accepted as **Highlight** by CVPR 2026!
 - *Jan. 2026*: &nbsp;🎉🎉 [SesaHand](https://alicezrzhao.github.io/sesahand) is accepted by ICLR 2026!
-- *Dec. 2025*: Excited to introduce [BiCo](https://refkxh.github.io/BiCo_Webpage/) that enables flexible concept composition from images and videos!
+<!-- - *Dec. 2025*: Excited to introduce [BiCo](https://refkxh.github.io/BiCo_Webpage/) that enables flexible concept composition from images and videos! -->
 
 # 📝 Selected Papers
 
@@ -51,6 +52,21 @@ Junchao Huang, Guian Fang, Shengju Qian, **Xianghao Kong**, Zhuoran Zhao, Wei Hu
 <!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:A_FxGoFyzp5QC'></span></strong> -->
 
 - SolarWM is a **fully open and unified** interactive video world-model foundation comprising a reconfigurable multi-source data infrastructure and a scalable backbone-native adaptation framework.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report</div><img src='images/Zoooo_WM_Teaser.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Toward Social World Models: Emergent Stories and Playable Cinematic Worlds](https://arxiv.org/abs/2611.35062)
+
+Zoooo Team
+
+[**Project**](https://research.zoooo.ai/Zoooo-WM)
+<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:A_FxGoFyzp5QC'></span></strong> -->
+
+- Zoooo-WM is a **social world model** that connects persistent social simulation, narrative discovery, and explicit world control.
 
 </div>
 </div>
