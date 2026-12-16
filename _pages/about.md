@@ -201,7 +201,7 @@ Junyu Luo<sup>*</sup>, Jiahui Fu<sup>*</sup>, **Xianghao Kong**, Chen Gao<sup>�
 # 🕴️ Academic Services
 
 - Organizer of the 7th [CVEU Workshop](https://cveu.github.io/) at SIGGRAPH 2025
-- Conference Reviewer for CVPR, ECCV, NeurIPS, ICLR, SIGGRAPH Asia, AAAI, ACM MM, Pacific Graphics, and BMVC
+- Conference Reviewer for CVPR, ECCV, NeurIPS, ICLR, SIGGRAPH Asia, AAAI, ACM MM, Pacific Graphics, BMVC, and ICME
 
 # 💬 Invited Talks
 
