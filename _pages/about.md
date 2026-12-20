@@ -25,6 +25,7 @@ My current research interest includes interactive videos, visual content generat
 
 # 🔥 News
 
+- *Dec. 2026*: &nbsp;🎉🎉 [SPAD](https://refkxh.github.io/SPAD_Webpage/) and [Mask Forcing](https://alicezrzhao.github.io/mask_forcing/) are accepted by ICLR 2027!
 - *Nov. 2026*: Excited to introduce [Zoooo-WM](https://research.zoooo.ai/Zoooo-WM), a step toward **social world models** built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction.
 - *Nov. 2026*: We release [SolarWM-H3 Memory](https://solarx-team.github.io/SolarWM-H3-Memory/), improving long-term scene consistency and preserving visual details across revisits.
 - *Oct. 2026*: We release [SolarWM-H3 Realtime](https://solarx-team.github.io/SolarWM-H3-Realtime/), enabling low-latency interactive video generation from an image and a prompt, with real-time camera control.
@@ -67,6 +68,20 @@ Zoooo Team
 <!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:A_FxGoFyzp5QC'></span></strong> -->
 
 - Zoooo-WM is a **social world model** that connects persistent social simulation, narrative discovery, and explicit world control.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/spad.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Eliminating Context and Timestep Redundancy from Autoregressive Video Diffusion](https://openreview.net/pdf?id=2b0M6Vi88P)
+
+**Xianghao Kong**, Shengju Qian, Zhuoran Zhao, Songchun Zhang, Junchao Huang, Songlin Yang, Xin Wang, Anyi Rao
+
+[**Project**](https://refkxh.github.io/SPAD_Webpage/) | [**Code**](https://github.com/refkxh/SPAD) | [**Checkpoints**](https://huggingface.co/refkxh/SPAD)
+
+- SPAD eliminates context and timestep redundancy in few-step autoregressive video diffusion via a fixed weak-temporal layer mask and confidence-guided adaptive denoising, accelerating both training and inference while improving generation quality.
 
 </div>
 </div>
@@ -161,6 +176,7 @@ Junyu Luo<sup>*</sup>, Jiahui Fu<sup>*</sup>, **Xianghao Kong**, Chen Gao<sup>�
 </div>
 </div>
 
+- [Mask Forcing: Improving Autoregressive Video Diffusion Distillation via Dual-Noise Masking Rollout](https://alicezrzhao.github.io/mask_forcing/), Zhuoran Zhao, Shengju Qian, Tongtong Liang, **Xianghao Kong**, Songchun Zhang, Junchao Huang, Guian Fang, Xin Wang, Pan Hui, Anyi Rao, **ICLR 2027**
 - [Video-MME-Logical: A Controlled Diagnostic Benchmark for Video Temporal-Logical Reasoning](https://mrakas.github.io/video-mme-logical/), Hohin Kwan<sup>*</sup>, Hongyu Li<sup>*</sup>, Renrui Zhang, Manyuan Zhang, **Xianghao Kong**, Anyi Rao, Jiahao Xie<sup>†</sup>, Si Liu, **EMNLP 2026** (Findings)
 - [ShotVerse: Advancing Cinematic Camera Control for Text-Driven Multi-Shot Video Creation](https://shotverse.github.io/), Songlin Yang<sup>*</sup>, Zhe Wang<sup>*</sup>, Xuyi Yang<sup>*</sup>, Songchun Zhang, **Xianghao Kong**, Taiyi Wu, Xiaotong Zhao, Ran Zhang, Alan Zhao, Anyi Rao, **SIGGRAPH Asia 2026**
 - [FlexComposer: Unified Video Compositing from Images to Dynamic Footage with Flexible Trajectory Control](https://franklinz233.github.io/projects/flexcomposer/), Songchun Zhang, Sitong Guo, **Xianghao Kong**, Pengwei Liu, Yuwei Guo, Lvmin Zhang, Anyi Rao, **ECCV 2026**
