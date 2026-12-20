@@ -50,7 +50,7 @@ My current research interest includes interactive videos, visual content generat
 Junchao Huang, Guian Fang, Shengju Qian, **Xianghao Kong**, Zhuoran Zhao, Wei Huang, Yihua Du, Zixin Zhang, Justin Cui, Yuchao Gu, Yukang Chen, Xinting Hu, Tianyu He, Shaoshuai Shi, Zhuotao Tian, Xin Wang, Mike Zheng Shou, Li Jiang
 
 [**Project**](https://junchao-cs.github.io/SolarWM-Web/) | [**Code**](https://github.com/Junchao-cs/SolarWM) | [**Checkpoints**](https://huggingface.co/collections/junchaoh-cs/solarwm) | [**Dataset**](https://huggingface.co/datasets/junchaoh-cs/SolarWM-Data) | [**Realtime**](https://solarx-team.github.io/SolarWM-H3-Realtime/) | [**Memory**](https://solarx-team.github.io/SolarWM-H3-Memory)
-<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:A_FxGoFyzp5QC'></span></strong> -->
+<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:4TOpqqG69KYC'></span></strong> -->
 
 - SolarWM is a **fully open and unified** interactive video world-model foundation comprising a reconfigurable multi-source data infrastructure and a scalable backbone-native adaptation framework.
 
@@ -65,7 +65,7 @@ Junchao Huang, Guian Fang, Shengju Qian, **Xianghao Kong**, Zhuoran Zhao, Wei Hu
 Zoooo Team
 
 [**Project**](https://research.zoooo.ai/Zoooo-WM)
-<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:A_FxGoFyzp5QC'></span></strong> -->
+<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:7PzlFSSx8tAC'></span></strong> -->
 
 - Zoooo-WM is a **social world model** that connects persistent social simulation, narrative discovery, and explicit world control.
 
@@ -80,6 +80,7 @@ Zoooo Team
 **Xianghao Kong**, Shengju Qian, Zhuoran Zhao, Songchun Zhang, Junchao Huang, Songlin Yang, Xin Wang, Anyi Rao
 
 [**Project**](https://refkxh.github.io/SPAD_Webpage/) | [**Code**](https://github.com/refkxh/SPAD) | [**Checkpoints**](https://huggingface.co/refkxh/SPAD)
+<!-- <strong><span class='show_paper_citations' data=''></span></strong> -->
 
 - SPAD eliminates context and timestep redundancy in few-step autoregressive video diffusion via a fixed weak-temporal layer mask and confidence-guided adaptive denoising, accelerating both training and inference while improving generation quality.
 
@@ -94,7 +95,7 @@ Zoooo Team
 **Xianghao Kong**, Zeyu Zhang, Yuwei Guo, Zhuoran Zhao, Songchun Zhang, Anyi Rao
 
 [**Project**](https://refkxh.github.io/BiCo_Webpage/) | [**Code**](https://github.com/refkxh/bico)
-<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:A_FxGoFyzp5QC'></span></strong> -->
+<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:LkGwnXOMwfcC'></span></strong> -->
 
 - Bind & Compose (BiCo) is a one-shot method that enables flexible visual concept composition by binding visual concepts with the corresponding prompt tokens and composing the target prompt with bound tokens from various sources.
 
@@ -109,7 +110,7 @@ Zoooo Team
 **Xianghao Kong**, Hansheng Chen, Yuwei Guo, Lvmin Zhang, Gordon Wetzstein, Maneesh Agrawala, Anyi Rao
 
 <!-- [**Code**](https://github.com/refkxh/C-Instructor) -->
-<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:A_FxGoFyzp5QC'></span></strong> -->
+<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:_FxGoFyzp5QC'></span></strong> -->
 
 - IF-V2V is an Inversion-Free method that can adapt off-the-shelf flow-matching-based I2V models for video editing without significant computational overhead.
 
@@ -124,7 +125,7 @@ Zoooo Team
 **Xianghao Kong**, Qiaosong Qi, Yuanbin Wang, Biaolong Chen, Aixi Zhang<sup>†</sup>, Anyi Rao<sup>†</sup>
 
 <!-- [**Code**](https://github.com/refkxh/C-Instructor) -->
-<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:AWF5omc3nYNoC'></span></strong> -->
+<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:WF5omc3nYNoC'></span></strong> -->
 
 - ProFashion is a prototype-guided fashion video generation framework leveraging multiple reference images and human keypoint motion flow to achieve improved view consistency and temporal coherence.
 
@@ -139,7 +140,7 @@ Zoooo Team
 **Xianghao Kong**<sup>*</sup>, Jinyu Chen<sup>*</sup>, Wenguan Wang<sup>†</sup>, Hang Su, Xiaolin Hu, Yi Yang, Si Liu<sup>†</sup>
 
 [**Code**](https://github.com/refkxh/C-Instructor)
-<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:AzYLM7Y9cAGgC'></span></strong> -->
+<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:zYLM7Y9cAGgC'></span></strong> -->
 
 - C-Instructor is a method that utilizes the chain-of-thought-style prompt for style-controllable and content-controllable instruction generation.
 
@@ -154,7 +155,7 @@ Zoooo Team
 **Xianghao Kong**, Wentao Jiang, Jinrang Jia, Yifeng Shi<sup>†</sup>, Runsheng Xu, Si Liu
 
 [**Code**](https://github.com/refkxh/DUSA)
-<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:Ad1gkVwhDpl0C'></span></strong> -->
+<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:d1gkVwhDpl0C'></span></strong> -->
 
 - DUSA decouples the V2X collaborative sim2real domain adaptation problem into two sub-problems: sim2real adaptation and inter-agent adaptation.
 
@@ -169,7 +170,7 @@ Zoooo Team
 Junyu Luo<sup>*</sup>, Jiahui Fu<sup>*</sup>, **Xianghao Kong**, Chen Gao<sup>†</sup>, Haibing Ren, Hao Shen, Huaxia Xia, Si Liu
 
 [**Code**](https://github.com/fjhzhixi/3D-SPS)
-<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:Au5HHmVD_uO8C'></span></strong> -->
+<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:u5HHmVD_uO8C'></span></strong> -->
 
 - 3D-SPS bridges the gap between detection and matching in the 3D visual grounding task and localizes the target in a single stage.
 
