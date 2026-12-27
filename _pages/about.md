@@ -25,11 +25,12 @@ My current research interest includes interactive videos, visual content generat
 
 # 🔥 News
 
+- *Dec. 2026*: Excited to introduce [SolarWM-Lite](https://junchao-cs.github.io/SolarWM-Web/), a real-time interactive world model with **synchronized stereo audio**, **text-triggered events**, and **scene memory**, trained on less than 5% of SolarWM’s data!
 - *Dec. 2026*: &nbsp;🎉🎉 [SPAD](https://refkxh.github.io/SPAD_Webpage/) and [Mask Forcing](https://alicezrzhao.github.io/mask_forcing/) are accepted by ICLR 2027!
 - *Nov. 2026*: Excited to introduce [Zoooo-WM](https://research.zoooo.ai/Zoooo-WM), a step toward **social world models** built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction.
 - *Nov. 2026*: We release [SolarWM-H3 Memory](https://solarx-team.github.io/SolarWM-H3-Memory/), improving long-term scene consistency and preserving visual details across revisits.
 - *Oct. 2026*: We release [SolarWM-H3 Realtime](https://solarx-team.github.io/SolarWM-H3-Realtime/), enabling low-latency interactive video generation from an image and a prompt, with real-time camera control.
-- *Sept. 2026*: Excited to introduce [SolarWM](https://junchao-cs.github.io/SolarWM-Web/), a **fully open** foundation for building interactive video world models **from data preparation through long-horizon inference**!
+- *Sept. 2026*: Excited to introduce [SolarWM](https://junchao-cs.github.io/SolarWM-Web/v1/index.html), a **fully open** foundation for building interactive video world models **from data preparation through long-horizon inference**!
 - *Aug. 2026*: &nbsp;🎉🎉 [Video-MME-Logical](https://mrakas.github.io/video-mme-logical/) is accepted by EMNLP 2026 Findings!
 - *July 2026*: &nbsp;🎉🎉 [ShotVerse](https://shotverse.github.io/) is accepted by SIGGRAPH Asia 2026!
 - *June 2026*: &nbsp;🎉🎉 [FlexComposer](https://franklinz233.github.io/projects/flexcomposer/) and [MagicPrompt](http://arxiv.org/abs/2607.14595) are accepted by ECCV 2026!
@@ -42,17 +43,32 @@ My current research interest includes interactive videos, visual content generat
 
 *: equal contribution, †: corresponding author
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report</div><img src='images/solar.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report</div><img src='images/solarwm_lite.gif' alt="SolarWM-Lite demo with a penguin on a waterslide, a dragon, a phoenix, and a whale" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[SolarWM: Open Data and Scalable Training for Long-Horizon Video World Models](https://arxiv.org/abs/2609.02886)
+[SolarWM-Lite: Less Is More for Interactive World Models](https://arxiv.org/abs/2612.39765)
 
-Junchao Huang, Guian Fang, Shengju Qian, **Xianghao Kong**, Zhuoran Zhao, Wei Huang, Yihua Du, Zixin Zhang, Justin Cui, Yuchao Gu, Yukang Chen, Xinting Hu, Tianyu He, Shaoshuai Shi, Zhuotao Tian, Xin Wang, Mike Zheng Shou, Li Jiang
+Junchao Huang, Shengju Qian, Zixin Zhang, Zhuoran Zhao, Guian Fang, Dongyue Lu, Xinye Li, Yue Su, **Xianghao Kong**, Yihua Du, Zhuotao Tian, Xinting Hu, Shaoshuai Shi, Xin Wang, Li Jiang
 
-[**Project**](https://junchao-cs.github.io/SolarWM-Web/) | [**Code**](https://github.com/Junchao-cs/SolarWM) | [**Checkpoints**](https://huggingface.co/collections/junchaoh-cs/solarwm) | [**Dataset**](https://huggingface.co/datasets/junchaoh-cs/SolarWM-Data) | [**Realtime**](https://solarx-team.github.io/SolarWM-H3-Realtime/) | [**Memory**](https://solarx-team.github.io/SolarWM-H3-Memory)
-<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:4TOpqqG69KYC'></span></strong> -->
+[**Project**](https://junchao-cs.github.io/SolarWM-Web/) | [**Code**](https://github.com/Junchao-cs/SolarWM) | [**Checkpoints**](https://huggingface.co/junchaoh-cs/SolarWM-Lite-H3-33B) | [**Dataset**](https://huggingface.co/datasets/junchaoh-cs/SolarWM-Lite-Data)
+<!-- <strong><span class='show_paper_citations' data=''></span></strong> -->
 
-- SolarWM is a **fully open and unified** interactive video world-model foundation comprising a reconfigurable multi-source data infrastructure and a scalable backbone-native adaptation framework.
+- Trained on less than 5% of SolarWM’s data, SolarWM-Lite generates video with **synchronized stereo audio** in real time as you steer the camera. Lightweight LoRA adapters enable **text-triggered events** and **scene memory** without re-distillation.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/spad.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Eliminating Context and Timestep Redundancy from Autoregressive Video Diffusion](https://openreview.net/pdf?id=2b0M6Vi88P)
+
+**Xianghao Kong**, Shengju Qian, Zhuoran Zhao, Songchun Zhang, Junchao Huang, Songlin Yang, Xin Wang, Anyi Rao
+
+[**Project**](https://refkxh.github.io/SPAD_Webpage/) | [**Code**](https://github.com/refkxh/SPAD) | [**Checkpoints**](https://huggingface.co/refkxh/SPAD)
+<!-- <strong><span class='show_paper_citations' data=''></span></strong> -->
+
+- SPAD eliminates context and timestep redundancy in few-step autoregressive video diffusion via a fixed weak-temporal layer mask and confidence-guided adaptive denoising, accelerating both training and inference while improving generation quality.
 
 </div>
 </div>
@@ -72,17 +88,17 @@ Zoooo Team
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/spad.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report</div><img src='images/solarwm.gif' alt="SolarWM camera control demo" loading="lazy" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Eliminating Context and Timestep Redundancy from Autoregressive Video Diffusion](https://openreview.net/pdf?id=2b0M6Vi88P)
+[SolarWM: Open Data and Scalable Training for Long-Horizon Video World Models](https://arxiv.org/abs/2609.02886)
 
-**Xianghao Kong**, Shengju Qian, Zhuoran Zhao, Songchun Zhang, Junchao Huang, Songlin Yang, Xin Wang, Anyi Rao
+Junchao Huang, Guian Fang, Shengju Qian, **Xianghao Kong**, Zhuoran Zhao, Wei Huang, Yihua Du, Zixin Zhang, Justin Cui, Yuchao Gu, Yukang Chen, Xinting Hu, Tianyu He, Shaoshuai Shi, Zhuotao Tian, Xin Wang, Mike Zheng Shou, Li Jiang
 
-[**Project**](https://refkxh.github.io/SPAD_Webpage/) | [**Code**](https://github.com/refkxh/SPAD) | [**Checkpoints**](https://huggingface.co/refkxh/SPAD)
-<!-- <strong><span class='show_paper_citations' data=''></span></strong> -->
+[**Project**](https://junchao-cs.github.io/SolarWM-Web/v1/index.html) | [**Code**](https://github.com/Junchao-cs/SolarWM) | [**Checkpoints**](https://huggingface.co/collections/junchaoh-cs/solarwm) | [**Dataset**](https://huggingface.co/datasets/junchaoh-cs/SolarWM-Data) | [**Realtime**](https://solarx-team.github.io/SolarWM-H3-Realtime/) | [**Memory**](https://solarx-team.github.io/SolarWM-H3-Memory)
+<!-- <strong><span class='show_paper_citations' data='yQ0CXqUAAAAJ:4TOpqqG69KYC'></span></strong> -->
 
-- SPAD eliminates context and timestep redundancy in few-step autoregressive video diffusion via a fixed weak-temporal layer mask and confidence-guided adaptive denoising, accelerating both training and inference while improving generation quality.
+- SolarWM is a **fully open and unified** interactive video world-model foundation comprising a reconfigurable multi-source data infrastructure and a scalable backbone-native adaptation framework.
 
 </div>
 </div>
