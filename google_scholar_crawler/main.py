@@ -1,3 +1,4 @@
+from fp.fp import FreeProxy
 from scholarly import scholarly, ProxyGenerator
 import jsonpickle
 import json
@@ -5,9 +6,13 @@ from datetime import datetime
 import os
 
 
-# Setup proxy
+# https://github.com/jundymek/free-proxy/issues/66
+# The list dropped Code and HTTPS. Scholarly uses neither optional filter.
+FreeProxy._REQUIRED_COLUMNS = ('ip:port', 'protocol', 'anonymity')
+
 pg = ProxyGenerator()
-pg.FreeProxies()  # Use free rotating proxies
+if not pg.FreeProxies():
+    raise RuntimeError("No working proxy available for Google Scholar")
 scholarly.use_proxy(pg)
 
 
